@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-home</defaultLandingTab>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <tabs>standard-Chatter</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>Position__c</tabs>
+    <tabs>Job_Application__c</tabs>
+    <tabs>Candidate__c</tabs>
+    <tabs>loan__c</tabs>
+    <tabs>button__c</tabs>
+    <tabs>EX_LOAN__c</tabs>
+    <tabs>EX_PAYMENT__c</tabs>
+    <tabs>CLASS__c</tabs>
+    <tabs>MARKS__c</tabs>
+    <tabs>BRANCH__c</tabs>
+    <tabs>APPLICATION__c</tabs>
+    <tabs>ProductInfo__c</tabs>
+    <tabs>OrderInfo__c</tabs>
+</CustomApplication>

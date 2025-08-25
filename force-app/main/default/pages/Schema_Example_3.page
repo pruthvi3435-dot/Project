@@ -1,0 +1,5 @@
+<apex:page controller="Schema_Example_3">
+    <apex:dataTable value="{!customNames}" var="a">
+    <apex:column value="{!a}"/>
+    </apex:dataTable>
+</apex:page>

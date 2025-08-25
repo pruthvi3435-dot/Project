@@ -1,0 +1,34 @@
+<apex:page controller="Class16Home">
+    <apex:form >
+    <apex:pageBlock title="Account">
+        <apex:pageBlockSection title="Account" columns="2">
+            <apex:pageBlockSectionItem >
+                <apex:outputLabel value="Name"/>
+            <apex:inputText value="{!aw.name}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+                <apex:outputLabel value="Phone"/>
+            <apex:inputText value="{!aw.phone}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+                <apex:outputLabel value="Industry"/>
+            <apex:inputText value="{!aw.industry}"/>
+            </apex:pageBlockSectionItem>
+        </apex:pageBlockSection>
+        <apex:pageBlockSection title="Contact" columns="2">
+           <apex:pageBlockSectionItem >
+               <apex:outputLabel value="LastName"/>
+            <apex:inputText value="{!aw.lastName}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+               <apex:outputLabel value="FirstName"/>
+            <apex:inputText value="{!aw.firstName}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+               <apex:outputLabel value="Phone"/>
+            <apex:inputText value="{!aw.cphone}"/>
+            </apex:pageBlockSectionItem>
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

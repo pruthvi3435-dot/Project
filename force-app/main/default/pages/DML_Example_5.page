@@ -1,0 +1,35 @@
+<apex:page controller="Account_Line_Item">
+    <apex:form >
+    <apex:pageBlock title="Account">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Create" action="{!create}"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection title="Account" columns="1">
+              <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="Company"/>
+                  <apex:inputText value="{!accWrap.company}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="lastName"/>
+                  <apex:inputText value="{!accWrap.lastName}"/>
+            </apex:pageBlockSectionItem> 
+            <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="firstName"/>
+                  <apex:inputText value="{!accWrap.firstName}"/>
+            </apex:pageBlockSectionItem> 
+            <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="phone"/>
+                  <apex:inputText value="{!accWrap.phone}"/>
+            </apex:pageBlockSectionItem> 
+            <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="industry"/>
+                  <apex:inputText value="{!accWrap.industry}"/>
+            </apex:pageBlockSectionItem> 
+            <apex:pageBlockSectionItem >
+                  <apex:outputLabel value="email"/>
+                  <apex:inputText value="{!accWrap.email}"/>
+            </apex:pageBlockSectionItem> 
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

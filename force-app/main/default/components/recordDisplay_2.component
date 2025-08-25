@@ -1,0 +1,24 @@
+<apex:component >
+    <apex:attribute name="records" type="SObject[]" description="List of records"/>
+    <apex:attribute name="fields" type="String[]" description="List of field API names"/>
+    <apex:attribute name="headers" type="String[]" description="List of header labels"/>
+    <apex:attribute name="blockTitle" type="String" description="PageBlock title"/>
+
+    <apex:pageBlock title="{!blockTitle}">
+        <apex:pageBlockTable value="{!records}" var="row">
+            <apex:variable var="i" value="{!0}"/>
+            <apex:repeat value="{!fields}" var="fld">
+                <apex:column >
+                    <!-- Custom Header -->
+                    <apex:facet name="header">
+                        <apex:outputText value="{!headers[i]}"/>
+                    </apex:facet>
+
+                    <!-- Field Value -->
+                    <apex:outputText value="{!row[fld]}"/>
+                </apex:column>
+                <apex:variable var="i" value="{!i+1}"/>
+            </apex:repeat>
+        </apex:pageBlockTable>
+    </apex:pageBlock>
+</apex:component>

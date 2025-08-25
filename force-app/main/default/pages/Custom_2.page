@@ -1,0 +1,17 @@
+<apex:page controller="Custom_List_2">
+    <h2>Record Display Example</h2>
+
+    <!-- Show Accounts -->
+    <c:recordDisplay_2 records="{!accounts}" 
+        fields="{!accFields}" 
+        headers="{!accHeaders}" 
+        blockTitle="Accounts"/>
+
+    <br/><br/>
+
+    <!-- Show Contacts -->
+    <c:recordDisplay_2 records="{!contacts}" 
+        fields="{!conFields}" 
+        headers="{!conHeaders}" 
+        blockTitle="Contacts"/>
+</apex:page>

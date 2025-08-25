@@ -1,0 +1,21 @@
+<apex:page controller="bello">
+    <apex:form >
+        <apex:pageBlock title="Add Products">
+        
+            <apex:pageBlockTable value="{!productList}" var="p">
+                <apex:column headerValue="Product Name">
+                    <apex:inputText value="{!p.name}" />
+                </apex:column>
+            </apex:pageBlockTable>
+
+            <apex:pageBlockButtons >
+                <apex:commandButton value="Add Product Row" action="{!addRow}" rerender="pb" />
+                <apex:commandButton value="Save Products" action="{!saveProducts}" rerender="pb"/>
+            </apex:pageBlockButtons>
+        </apex:pageBlock>
+        
+        <apex:outputPanel id="pb">
+            <apex:messages />
+        </apex:outputPanel>
+    </apex:form>
+</apex:page>

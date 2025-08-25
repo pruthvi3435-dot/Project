@@ -1,0 +1,8 @@
+<apex:page controller="Schema_Example_1">
+    <apex:form >
+    <apex:dataTable value="{!objMap}"  var="a">
+        <apex:column value="{!a}"/>
+        </apex:dataTable>
+    </apex:form>
+</apex:page>
+<!--list of object names are shown in preview-->

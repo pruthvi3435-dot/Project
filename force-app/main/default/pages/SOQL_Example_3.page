@@ -1,0 +1,25 @@
+<apex:page controller="SOQL_Example_3">
+    <apex:form id="pb">
+    <apex:pageBlock title="Search Data">
+        <apex:pageBlockButtons location="bottom">
+            <apex:commandButton value="Search" action="{!search}" reRender="pb"/>
+            <apex:commandButton value="Dynamic" action="{!callMe}" reRender="pb"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection >
+        <apex:pageBlockSectionItem >
+            <apex:outputLabel value="Account Name"/>
+            <apex:inputText value="{!accName}"/>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+            <apex:outputLabel value="Industry"/>
+            <apex:inputText value="{!accIndustry}"/>
+            </apex:pageBlockSectionItem>
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+        <apex:dataTable value="{!accounts}" var="a" cellpadding="5" rules="rows" border="frame" width="600" rendered="{!!ISNULL(accounts)}">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.Industry}"/>
+            <apex:column value="{!a.Rating}"/>
+        </apex:dataTable>        
+    </apex:form>
+</apex:page>

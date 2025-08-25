@@ -1,0 +1,9 @@
+<apex:page standardController="Account" recordSetVar="items" >
+    <apex:form >
+    <apex:dataTable value="{!items}" var="a" cellpadding="10" border="box" rows="5">
+        <apex:column >
+            <apex:commandLink value="{!a.Name}" action="/{!a.Id}"/>
+        </apex:column>
+        </apex:dataTable>
+    </apex:form>
+</apex:page>

@@ -1,0 +1,20 @@
+<apex:page controller="Action_Support_2">
+    <apex:form >
+    <apex:pageBlock title="Example" id="pb">
+        Name: <apex:inputText value="{!name}">
+        <apex:actionSupport event="onchange" action="{!callMe}" reRender="pb"/>
+        </apex:inputText>
+        <br/><br/>
+        City: <apex:inputText value="{!city}">
+        <apex:actionSupport event="onchange" action="{!callMe}" reRender="pb"/>
+        </apex:inputText><br/><br/>
+        Result: <apex:outputLabel value="{!result}"/><br/><br/>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
+<!-- Drawback:
+  when we want to apply the same thing for four elements four times we have to define
+Requiement: when the event occurs i have to go to java script in java script i want to perform some 
+validation.once the validation is completed then only i want to call Apex class method
+A) Action Function
+-->

@@ -1,0 +1,12 @@
+<apex:page controller="Schema_Example_6">
+    <apex:form >
+    <apex:dataTable value="{!pickMap}" var="a" cellpadding="2" rules="rows" border="frame">
+        <apex:column value="{!a}" headerValue="FieldName"/>
+        <apex:column headerValue="Options">
+        <apex:dataTable value="{!pickMap[a]}" var="b">
+            <apex:column value="{!b}"/>
+            </apex:dataTable>
+        </apex:column>
+        </apex:dataTable>
+    </apex:form>
+</apex:page>

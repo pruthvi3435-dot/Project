@@ -1,0 +1,77 @@
+<apex:page controller="Action_Pooler_Example">
+    <apex:form >
+        <apex:actionStatus startText="Loading..." id="mystatus"/>
+        <apex:actionPoller id="mypollar" action="{!callMe}" interval="5" reRender="one" status="mystatus"/>
+        <apex:outputLabel value="{!result}" id="one"/>
+        <script>
+        setTimeout(
+            function(){
+            mypollar.stop();
+            alert('Polling stopped after 20 seconds');
+            }  
+            ,20000 
+            );
+        </script>
+        <!--,20000  = 20000 milliseeconds-->
+    </apex:form>
+</apex:page>
+
+
+
+<!--if we want some action to be recursively performed after a given interval of time
+then we go for action pooler.
+when the transaction starts i want to print a message which is called action status=Loading
+
+generally asked questions  (in vf) in interview:
+remote action
+action support 
+action pooler
+action function
+action region
+action status  
+difference between pageblocktable datatable
+how many records we can display in the pageblocktable(1000). what if we want to display 10000records
+pageBlockTable- use <apex:page controller="Action_Pooler_Example" readOnly="true">
+Normally:
+
+Visualforce page without readOnly="true" → Can only query 1,000 records.
+
+This is because Salesforce saves the data in view state (memory) so it can remember it for next request. Saving too much makes the page heavy.
+
+With readOnly="true:
+
+Salesforce says: "Oh, you are not editing anything, just showing data? Fine, I won’t save it in memory."
+
+Since it’s not saving it, it allows you to query up to 10,000 records.
+
+But you cannot edit or save data on that page.
+
+Example:
+
+apex
+Copy
+Edit
+<apex:page controller="MyController" readOnly="true">
+   <apex:pageBlockTable value="{!accounts}" var="a">
+      <apex:column value="{!a.Name}" />
+   </apex:pageBlockTable>
+</apex:page>
+Controller:
+
+apex
+Copy
+Edit
+public class MyController {
+    public List<Account> accounts { get; set; }
+    public MyController() {
+        accounts = [SELECT Id, Name FROM Account LIMIT 10000]; // Works
+    }
+}
+Without readOnly="true", LIMIT 10000 will give an error.
+With readOnly="true", it works.
+
+One-line memory tip:
+📜 readOnly="true" = "Display only, no editing → can show 10,000 records."
+
+If you want, I can make a simple diagram showing how Salesforce treats both cases. Would that help you remember it?
+-->

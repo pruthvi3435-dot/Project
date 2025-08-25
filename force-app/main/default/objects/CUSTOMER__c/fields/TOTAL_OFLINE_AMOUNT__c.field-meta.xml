@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TOTAL_OFLINE_AMOUNT__c</fullName>
+    <label>TOTAL OFLINE AMOUNT</label>
+    <summarizedField>button__c.amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>button__c.mode__c</field>
+        <operation>equals</operation>
+        <value>cash</value>
+    </summaryFilterItems>
+    <summaryForeignKey>button__c.CUSTOMER__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

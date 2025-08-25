@@ -1,0 +1,20 @@
+<apex:page controller="DataTableExample2">
+    <apex:form >
+        <!-- Show success/error messages -->
+        <apex:pageMessages />
+        
+        <!-- Editable Account table -->
+        <apex:dataTable value="{!accList}" var="acc" border="1">
+            <apex:column headerValue="Account Name">
+                <apex:inputText value="{!acc.Name}" />
+            </apex:column>
+            <apex:column headerValue="Industry">
+                <apex:inputText value="{!acc.Industry}" />
+            </apex:column>
+        </apex:dataTable>
+        
+        <br/>
+        <!-- Save button -->
+        <apex:commandButton value="Save" action="{!saveRecords}" />
+    </apex:form>
+</apex:page>

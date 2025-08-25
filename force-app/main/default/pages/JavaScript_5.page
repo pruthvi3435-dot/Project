@@ -1,0 +1,56 @@
+<apex:page controller="Product_Lines" id="page">
+    <script>
+    function show(myId){
+        var rowId=myId.split(':');
+        var amount=document.getElementById('page:fm:pb:pbt:'+rowId[4]+':price').value;
+        var quant=document.getElementById('page:fm:pb:pbt:'+rowId[4]+':quant').value;
+        var total=parseInt(amount)*parseInt(quant);
+        document.getElementById('page:fm:pb:pbt:'+rowId[4]+':total').value=total;
+    }
+    function callMe(myId){
+        var rowId=myId.split(':');
+        document.getElementById('page:fm:hid').value=rowId[4];
+        }
+    </script>
+    <!-- alert(rowId[4]); this will give row number -->
+    <!-- console.log(myId); this was used in function to know id of each quantity when we enter -->
+    <!--  page:fm:pb:pbt:0:quant 
+          page:fm:pb:pbt:1:quant
+          page:fm:pb:pbt:2:quant
+          myId.split(':');  -> page,fm,pb,pbt,0,quant    //split based on :
+                                0    1  2  3  4    5 
+          At 4th position we have row Id
+-->
+    
+    <apex:form id="fm">
+        <apex:inputHidden value="{!rowNo}" id="hid"/> <!--inputHidden means that will not be displayed on the page but it is there on the page-->
+    <apex:pageBlock title="Products" id="pb">
+        <apex:pageBlockTable value="{!products}" var="a" id="pbt">
+            <apex:column headerValue="Product Name">
+                <apex:inputText value="{!a.name}" id="name"/>
+            </apex:column>
+            <apex:column headerValue="Quantity">
+                <apex:inputText value="{!a.quantity}" id="quant" onchange="show(this.id)"/>
+            </apex:column>
+            <apex:column headerValue="Product Price">
+                <apex:inputText value="{!a.amount}" id="price" onchange="show(this.id)"/>
+            </apex:column>
+            <apex:column headerValue="Total"> <!--total should automatically calculated-->
+                <apex:inputText value="{!a.total}" id="total"/>
+            </apex:column>            
+            <apex:column headerValue="Action">
+                <!--when we click on add below it row should be add, Now any add clicked row 
+                    is adding at the bottom
+Q) How do you pass row number to Apex class
+if we want to delete we say List.remove(index) 
+if we want to add a element at a paarticular position List.add(Index,Element)
+then how do you pass index value from Java Script to Apex class
+-->
+                <apex:commandLink value="Add" action="{!add}" reRender="pbt" id="b1" onclick="callMe(this.Id)" />
+                &nbsp; \&nbsp;
+                <apex:commandLink value="Del" action="{!delRow}" reRender="pbt" id="b2" onclick="callMe(this.Id)"/>
+            </apex:column>
+        </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

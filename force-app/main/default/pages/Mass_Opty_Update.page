@@ -1,0 +1,14 @@
+<apex:page standardController="Opportunity" extensions="Mass_Opty_Update" recordSetVar="items">
+    <apex:form >
+    <apex:pageBlock title="Opportunity">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Update" action="{!updateData}"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockTable value="{!opty}" var="a">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.StageName}"/>
+            <apex:column value="{!a.CloseDate}"/> 
+        </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

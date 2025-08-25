@@ -1,0 +1,19 @@
+<apex:page controller="Sobject_Example_1">
+    <apex:form >
+        <apex:pageBlock title="Account">
+            <apex:pageBlockSection columns="1">
+                <apex:outputText value="{!acc.Name}"/>
+                <apex:outputText value="{!acc.Phone}"/>
+                <apex:outputText value="{!acc.Industry}"/> 
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+        <apex:pageBlock title="Contacts">
+             <apex:pageBlockSection columns="1">
+                 <apex:inputField value="{!con.lastName}"/>
+                 <apex:inputField value="{!con.firstName}"/>
+                 <apex:inputField value="{!con.phone}"/>
+             <apex:inputField value="{!con.email}"/>  
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

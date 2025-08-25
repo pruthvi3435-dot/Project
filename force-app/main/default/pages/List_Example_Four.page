@@ -1,0 +1,29 @@
+<apex:page controller="List_Example_Four">
+    <apex:form id="pm">
+    <apex:pageBlock title="Account-Contact">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Add" action="{!addEle}" reRender="pm"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection title="Account">
+            <apex:inputText value="{!ac.acc.Name}"/>
+            <apex:inputText value="{!ac.acc.Industry}"/>
+            <apex:inputText value="{!ac.acc.Phone}"/>
+            <apex:inputText value="{!ac.acc.Rating}"/>
+        </apex:pageBlockSection>
+        <apex:pageBlockSection title="Contact">
+            <apex:inputText value="{!ac.con.LastName}"/>
+            <apex:inputText value="{!ac.con.FirstName}"/>
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+        <apex:pageBlock rendered="{!accounts.size>0}">
+            <apex:pageBlockTable value="{!accounts}" var="a">
+                <apex:column value="{!a.acc.Name}"/>
+                <apex:column value="{!a.acc.Industry}"/>
+                <apex:column value="{!a.acc.Phone}"/>
+                <apex:column value="{!a.acc.Rating}"/>
+                <apex:column value="{!a.con.LastName}"/>
+                <apex:column value="{!a.con.FirstName}"/>
+            </apex:pageBlockTable>        
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

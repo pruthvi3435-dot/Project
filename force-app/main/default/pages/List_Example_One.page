@@ -1,0 +1,24 @@
+<apex:page controller="List_Example_One">
+    <apex:form >
+    <apex:pageBlock title="Example" id="fm">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Add" action="{!addMe}" reRender="fm"/>
+            <apex:commandButton value="Clear" action="{!clearData}" reRender="fm"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection columns="2">
+            <apex:inputText value="{!acc.Name}"/>
+            <apex:inputText value="{!acc.Industry}"/>
+            <apex:inputText value="{!acc.Phone}"/>
+            <apex:inputText value="{!acc.Rating}"/>
+        </apex:pageBlockSection>
+        <apex:pageBlockSection columns="1" rendered="{!accounts.size>0}">
+        <apex:pageBlockTable value="{!accounts}" var="a">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.Industry}"/>
+            <apex:column value="{!a.Rating}"/>
+            <apex:column value="{!a.Phone}"/>
+            </apex:pageBlockTable>
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

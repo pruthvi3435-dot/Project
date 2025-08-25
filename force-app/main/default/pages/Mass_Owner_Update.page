@@ -1,0 +1,13 @@
+<apex:page standardController="Account" extensions="Mass_Owner_Update" recordSetVar="items">
+    <apex:form >
+    <apex:pageBlock title="Accounts_Selected">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Update Owner" action="{!invoke}"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockTable value="{!accounts}" var="a">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.Owner.Name}" headerValue="Current Owner"/>
+        </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

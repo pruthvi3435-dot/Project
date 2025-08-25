@@ -1,0 +1,2 @@
+<apex:page standardController="Contact" extensions="Contact_Get_In_Touch" action="{!sendMail}">
+</apex:page>

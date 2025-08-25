@@ -1,0 +1,28 @@
+<apex:page controller="List_Example_Three">
+    <apex:form >
+    <apex:pageBlock title="Lead-Opprtunity" id="pm">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Add" action="{!addit}" reRender="pm"/>
+            <apex:commandButton value="Clear" action="{!clear}" reRender="pm"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection title="Lead">
+            <apex:inputText value="{!tc.ld.FirstName}"/>
+            <apex:inputText value="{!tc.ld.LastName}"/>
+            <apex:inputText value="{!tc.ld.Company}"/>
+        </apex:pageBlockSection>
+        <apex:pageBlockSection title="Opportunity">
+            <apex:inputText value="{!tc.op.Name}"/>
+            <apex:inputText value="{!tc.op.Amount}"/>
+        </apex:pageBlockSection>
+        <apex:pageBlockSection columns="1" rendered="{!companies.size>0}">
+           <apex:pageBlockTable value="{!companies}" var="a">
+            <apex:column value="{!a.ld.FirstName}"/>
+            <apex:column value="{!a.ld.LastName}"/>
+               <apex:column value="{!a.ld.Company}"/>
+                <apex:column value="{!a.op.Name}"/>
+               <apex:column value="{!a.op.Amount}"/>
+            </apex:pageBlockTable>                     
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

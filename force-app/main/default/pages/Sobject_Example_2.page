@@ -1,0 +1,18 @@
+<apex:page controller="Sobject_Example_2">
+    <apex:form >
+        <apex:pageBlock title="Opportunity">
+            <apex:pageBlockSection title="Opportunity" collapsible="false">
+                <apex:inputField value="{!opty.Name}"/>
+               <apex:inputField value="{!opty.StageName}"/>
+               <apex:inputField value="{!opty.CloseDate}"/>
+               <apex:inputField value="{!opty.Amount}"/>
+                </apex:pageBlockSection>
+       <apex:pageBlockSection title="lead" collapsible="false">
+               <apex:inputField value="{!mylead.LastName}"/>
+               <apex:inputField value="{!mylead.FirstName}"/>
+               <apex:inputField value="{!mylead.email}"/>
+               <apex:inputField value="{!mylead.phone}"/>
+           </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

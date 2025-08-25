@@ -1,0 +1,24 @@
+<apex:page controller="DataTableExample3">
+    <style>
+        .myTable { 
+            border: 2px solid black; 
+            border-collapse: collapse; 
+            width: 50%; 
+        }
+        .myTable th { 
+            background-color: #f2f2f2; 
+        }
+        .myTable td, .myTable th { 
+            padding: 5px; 
+            border: 1px solid gray; 
+            text-align: left;
+        }
+    </style>
+
+    <apex:form >
+        <apex:dataTable value="{!accList}" var="acc" styleClass="myTable">
+            <apex:column headerValue="Account Name" value="{!acc.Name}" />
+            <apex:column headerValue="Industry" value="{!acc.Industry}" />
+        </apex:dataTable>
+    </apex:form>
+</apex:page>

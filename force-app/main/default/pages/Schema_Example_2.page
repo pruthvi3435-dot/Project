@@ -1,0 +1,6 @@
+<apex:page controller="Schema_Example_2">
+    <apex:dataTable value="{!objResult}" var="a" cellpadding="10" rules="rows" border="frame">
+        <apex:column value="{!a}" headerValue="Key"/>
+        <apex:column value="{!objResult[a]}" headerValue="value"/>
+    </apex:dataTable>
+</apex:page>

@@ -1,0 +1,4 @@
+<apex:page >
+    <c:capital empName="Satish Myla" color="red"/>
+    <c:capital empName="Kiran" color="green"/>
+</apex:page>

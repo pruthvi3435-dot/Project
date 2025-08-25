@@ -1,0 +1,16 @@
+<apex:page controller="DataTableExample4">
+    <apex:form >
+        <!-- Outer table for Accounts -->
+        <apex:dataTable value="{!accList}" var="acc" border="1">
+            <apex:column headerValue="Account Name" value="{!acc.Name}" />
+            
+            <!-- Inner table for related Contacts -->
+            <apex:column headerValue="Contacts">
+                <apex:dataTable value="{!acc.Contacts}" var="con" border="1">
+                    <apex:column value="{!con.LastName}" />
+                    <apex:column value="{!con.Email}" />
+                </apex:dataTable>
+            </apex:column>
+        </apex:dataTable>
+    </apex:form>
+</apex:page>

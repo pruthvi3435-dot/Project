@@ -1,0 +1,5 @@
+<apex:page controller="Schema_Example_4">
+    <apex:dataTable value="{!fldMap}" var="a">
+        <apex:column value="{!a}"/>
+    </apex:dataTable>
+</apex:page>

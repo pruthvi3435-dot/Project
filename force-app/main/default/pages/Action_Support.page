@@ -1,0 +1,25 @@
+<apex:page controller="Action_Support_Example">
+    <apex:form >
+    <apex:pageBlock title="Field_Dependency">
+        <apex:pageBlockSection columns="1" id="ps">
+        <apex:pageBlockSectionItem >
+            <apex:outputLabel value="City"/>
+            <apex:selectList size="1" value="{!citySelected}">
+                <apex:selectOptions value="{!cities}"/> 
+                <apex:actionSupport event="onchange" action="{!setOptions}" reRender="ps"/>  <!--in which ever the element the event is occuring 
+in that element we write action support
+if event occurs don't call java script , call apex class method
+generally when the apex class is called ? when you click on button or link, but here change occurs 
+on any element you want apex side action to be performed then we go for Action support-->
+            </apex:selectList>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+            <apex:outputLabel value="Places"/>
+            <apex:selectList size="1">
+                <apex:selectOptions value="{!places}"/> 
+            </apex:selectList>
+            </apex:pageBlockSectionItem>
+        </apex:pageBlockSection>        
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

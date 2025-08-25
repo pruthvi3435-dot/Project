@@ -1,0 +1,22 @@
+<apex:page controller="Remote_Example" id="pg">
+    <apex:form id="fm">
+        <script>
+        function show(){
+        Remote_Example.callMe(
+            'Satish',
+            function(result,event){
+            document.getElementById('pg:fm:res').innerHTML=result;                    
+            }
+        )
+        }
+        </script>
+<!--apex callMe is a static method so is we call it as calssName.Method
+It expects the parameter so - Satish
+the method will return some result  that result is captured by function(result,event)
+event wil tell success or failure. whatever the method is giving that is the result
+
+-->
+        <apex:commandButton Value="Submit" oncomplete="show()"/>
+        <apex:outputLabel id="res"/>
+    </apex:form>
+</apex:page>

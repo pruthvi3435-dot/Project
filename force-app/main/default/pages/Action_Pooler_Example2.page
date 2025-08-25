@@ -1,0 +1,16 @@
+<apex:page controller="Apex_ActionPooler2">
+    <apex:form >
+        <!-- Displays "Loading..." while waiting for server -->
+        <apex:actionStatus startText="Loading..." id="mystatus"/>
+        
+        <!-- Poller runs every 5 seconds until run becomes false -->
+        <apex:actionPoller action="{!callMe}" 
+            interval="5" 
+            reRender="one" 
+            status="mystatus" 
+            rendered="{!run}"/>
+        
+        <!-- Display the result -->
+        <apex:outputLabel value="{!result}" id="one"/>
+    </apex:form>
+</apex:page>

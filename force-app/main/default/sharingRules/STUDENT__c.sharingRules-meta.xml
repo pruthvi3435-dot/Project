@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>ram</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>ram</label>
+        <sharedTo>
+            <role>RECRUITING_MANAGER</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>type_of_study__c</field>
+            <operation>equals</operation>
+            <value>formal</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

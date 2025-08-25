@@ -1,0 +1,38 @@
+<apex:page controller="DualListController">
+    <!-- The form wraps all the UI elements so they can send data back to the server -->
+    <apex:form id="lists">
+        
+        <!-- A block to visually group the content -->
+        <apex:pageBlock title="Dual List Example">
+            
+            <!-- We create 3 columns: Left Box | Buttons | Right Box -->
+            <apex:pageBlockSection columns="3">
+                
+                <!-- LEFT BOX: Shows items in leftValues list -->
+                <!-- multiselect="true" allows selecting multiple items -->
+                <apex:selectList value="{!selectedLeft}" multiselect="true" size="8" style="width:150px;">
+                    <!-- Populate the box with options from the leftValues list -->
+                    <apex:selectOptions value="{!leftValues}"/>
+                </apex:selectList>
+                
+                <!-- BUTTONS in the middle -->
+                <!-- panelGrid helps arrange buttons vertically -->
+                <apex:panelGrid columns="1">
+                    <!-- "Add →" button moves selected items from LEFT → RIGHT -->
+                    <!-- rerender="lists" refreshes the whole form so both boxes update -->
+                    <apex:commandButton value="Add →" action="{!addToRight}" rerender="lists"/>
+                    
+                    <!-- "← Delete" button moves selected items from RIGHT → LEFT -->
+                    <apex:commandButton value="← Delete" action="{!removeFromRight}" rerender="lists"/>
+                </apex:panelGrid>
+                
+                <!-- RIGHT BOX: Shows items in rightValues list -->
+                <apex:selectList value="{!selectedRight}" multiselect="true" size="8" style="width:150px;">
+                    <!-- Populate the box with options from the rightValues list -->
+                    <apex:selectOptions value="{!rightValues}"/>
+                </apex:selectList>
+            
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

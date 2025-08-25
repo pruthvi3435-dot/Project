@@ -1,0 +1,11 @@
+Dear {!Case.OwnerFirstName},
+A new high priority case has been created:
+Case Number : {!Case.CaseNumber}
+Subject : {!Case.Subject}
+Priority : {!Case.Priority}
+Description: {!Case.Description}
+
+Please address this case promptly.
+
+Thankk You, 
+Salesforce Support Team

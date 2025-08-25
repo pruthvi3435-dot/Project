@@ -1,0 +1,7 @@
+Dear Customer,
+Your application form is approved with the following details
+Account Name : {!Account.Name}
+Industry : {!Account.Industry}
+Phone : {!Account.Phone}
+Thanks, 
+Sales Team

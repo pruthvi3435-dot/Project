@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Job Level --></label>
+    <name>Job_Level__c</name>
+    <picklistValues>
+        <masterLabel>FN100</masterLabel>
+        <translation><!-- FN100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FN200</masterLabel>
+        <translation><!-- FN200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HR100</masterLabel>
+        <translation><!-- HR100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HR200</masterLabel>
+        <translation><!-- HR200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT100</masterLabel>
+        <translation><!-- IT100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT200</masterLabel>
+        <translation><!-- IT200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MC100</masterLabel>
+        <translation><!-- MC100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MC200</masterLabel>
+        <translation><!-- MC200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RO100</masterLabel>
+        <translation><!-- RO100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RO200</masterLabel>
+        <translation><!-- RO200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WH100</masterLabel>
+        <translation><!-- WH100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WH200</masterLabel>
+        <translation><!-- WH200 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

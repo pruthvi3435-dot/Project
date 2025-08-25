@@ -1,0 +1,29 @@
+<apex:page controller="DML_Example_1">
+    <apex:form >
+      <apex:pageMessages />
+        <apex:pageBlock title="DML_Example_1" id="pb">
+            <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Create" action="{!create}"/>
+            <apex:commandButton value="Cancel" action="{!cancel}" reRender="pb"/>
+            </apex:pageBlockButtons>
+            <apex:pageBlockSection columns="1">
+            <apexPageBlockSectionItem>
+                <apex:outputLabel value="Name"/>
+                <apex:inputText value="{!accName}"/>
+                </apexPageBlockSectionItem>
+                <apexPageBlockSectionItem>
+                <apex:outputLabel value="Phone"/>
+                <apex:inputText value="{!phone}"/>
+                </apexPageBlockSectionItem>
+                <apexPageBlockSectionItem>
+                <apex:outputLabel value="Industry"/>
+                <apex:inputText value="{!industry}"/>
+                </apexPageBlockSectionItem>
+                <apexPageBlockSectionItem>
+                <apex:outputLabel value="Rating"/>
+                <apex:inputText value="{!rating}"/>
+                </apexPageBlockSectionItem>
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

@@ -1,0 +1,7 @@
+Dear Customer,<br/>
+Your Details are modified successfully. Current Details are<br/><br/>
+<b>Name:</b>:{!Account.Name}<br/>
+<b>Phone:</b>:{!Account.Phone}<br/>
+<b>Type:</b>:{!Account.Type}<br/>
+Thanks<br/>
+Sales Team

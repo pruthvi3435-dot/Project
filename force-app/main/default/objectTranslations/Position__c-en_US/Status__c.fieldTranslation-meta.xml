@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Status --></label>
+    <name>Status__c</name>
+    <picklistValues>
+        <masterLabel>New Position</masterLabel>
+        <translation><!-- New Position --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending approval</masterLabel>
+        <translation><!-- Pending approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>approved</masterLabel>
+        <translation><!-- approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>closed cancelled</masterLabel>
+        <translation><!-- closed cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>closed filled</masterLabel>
+        <translation><!-- closed filled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>closed not</masterLabel>
+        <translation><!-- closed not --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>open approved</masterLabel>
+        <translation><!-- open approved --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

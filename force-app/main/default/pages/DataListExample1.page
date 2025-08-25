@@ -1,0 +1,15 @@
+<apex:page controller="DataListExample1">
+    <style>
+    .customList li {
+        color: blue;
+        font-weight: bold;
+    }
+</style>
+    <apex:dataList value="{!accList}" var="acc" styleClass="customList">
+        <apex:outputLink value="/{!acc.id}">
+        {!acc.Name}</apex:outputLink> - {!acc.Industry}
+        <apex:dataList value="{!acc.Contacts}" var="con" type="unordered">
+        - {!con.LastName} ({!con.Email})
+    </apex:dataList>
+    </apex:dataList>
+</apex:page>

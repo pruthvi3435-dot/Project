@@ -1,0 +1,25 @@
+<apex:page >
+    <script src="/soap/ajax/64.0/connection.js" type="text/javascript">
+    </script>
+    <script>
+    // sforce.connection.sessionId='{!GETSESSIONID()}'; //first method
+    //alert(sforce.connection.sessionId);
+// if we want to connect with our own user name and password //second method-I dont want to login as a current user, i want to login as a student
+    var result=sforce.connection.login('gvijayanirmala3435@gmail.com','gvijaya3435@'); //security token-see chatGpt
+    alert(result.sessionId); // NOT WORKED see chatGpt
+    </script>
+<!--64.0 is the version of the API
+vf is connected to server
+But,java script runs independently from the vf page.
+JS is going to run like asyncronous call. If you want to make connection to the database from 
+the JS, we have to first establish webservice call.if we want to make a webservice call I have
+to pass my session ID.
+if we make a webservice call then they will give you one session Id with that Id.Boss this is
+my Id  conncet to this database and give me my data.
+we cannot directly make a call to database, we have to prove who you are.
+there are two ways are proving who you are:
+1.include connection.js file then pass the sessionId of current user or specific user whome you want
+1.1 for specific user =user name, password , security token (if ip address restriction is not there
+ ignore security token)
+-->
+</apex:page>

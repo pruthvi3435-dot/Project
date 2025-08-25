@@ -1,0 +1,12 @@
+<apex:page controller="DataTableExample1">
+    <apex:form >
+    <apex:dataTable value="{!accList}" var="acc" border="3" cellpadding="5" cellspacing="5">
+    <apex:column headerValue="Account Name">
+        <apex:outputLink value="/{!acc.id}">{!acc.Name}</apex:outputLink>
+        </apex:column>
+        
+       <apex:column headerValue="Industry" value="{!acc.Industry}"/>       
+    <apex:column headerValue="Phone" value="{!acc.Phone}" />
+</apex:dataTable>
+</apex:form>
+</apex:page>

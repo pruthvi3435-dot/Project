@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>mode__c</fullName>
+    <label>mode</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>online</fullName>
+                <default>false</default>
+                <label>online</label>
+            </value>
+            <value>
+                <fullName>cash</fullName>
+                <default>false</default>
+                <label>cash</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

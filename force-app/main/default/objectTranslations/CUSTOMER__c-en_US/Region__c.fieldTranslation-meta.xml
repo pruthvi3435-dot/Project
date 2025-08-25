@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Region --></label>
+    <name>Region__c</name>
+    <picklistValues>
+        <masterLabel>Ben1</masterLabel>
+        <translation><!-- Ben1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ben2</masterLabel>
+        <translation><!-- Ben2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chen1</masterLabel>
+        <translation><!-- Chen1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chen2</masterLabel>
+        <translation><!-- Chen2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyd1</masterLabel>
+        <translation><!-- Hyd1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyd2</masterLabel>
+        <translation><!-- Hyd2 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

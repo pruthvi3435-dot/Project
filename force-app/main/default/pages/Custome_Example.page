@@ -1,0 +1,6 @@
+<apex:page >
+    <c:firstOne empName="Ravi Mohan" color="red"/>
+    <br/>
+    <c:firstOne empName="Prasad" color="Yellow"/>
+</apex:page>
+<!--because you dont have any name space we will use custom name space =c-->

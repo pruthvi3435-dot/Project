@@ -1,0 +1,13 @@
+<apex:page controller="Styling">
+    <style>
+        .highlight {
+            color: blue;              /* Text colour */
+            background-color: yellow; /* Background colour */
+            font-weight: bold;        /* Bold text */
+            padding: 5px;              /* Space around text */
+        }
+    </style>
+    
+    <!-- Using styleClass to apply CSS -->
+    <apex:outputText value="{!importantText}" styleClass="highlight" />
+</apex:page>

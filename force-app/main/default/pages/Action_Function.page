@@ -1,0 +1,27 @@
+<apex:page controller="Action_Support_2">
+    <apex:form >
+        <script>
+        function show(){
+        fun('SRNagar',40);
+        }        
+        </script>
+        <apex:actionFunction name="fun" action="{!callMe}" reRender="pb"> <!--if somebody call
+actionFunction named fun it is going to call method called callMe
+fun is called from Java Script
+-->
+            <apex:param name="place" assignTo="{!place}" value=""/>
+            <apex:param name="age" assignTo="{!age}" value=""/>
+<!--before you run the method called callMe, assign the value of place and age then you call 
+the method
+-->
+        </apex:actionFunction>   
+    <apex:pageBlock title="Example" id="pb">
+        Name: <apex:inputText value="{!name}" onchange="show()"/><br/><br/>
+        City: <apex:inputText value="{!city}" onchange="show()"/><br/><br/>
+        Result: <apex:outputLabel value="{!result}"/><br/><br/>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
+<!--action function is also like action support but action function is called from java script
+before we call the method from apex class we can also set the values of a variables
+-->

@@ -1,0 +1,45 @@
+<apex:page controller="Action_Function_Example" id="page">
+    <apex:form id="fm">
+        <script>
+        function show(){
+        var name=document.getElementById('page:fm:pb:name').value;
+            var industry=document.getElementById('page:fm:pb:industry').value;
+            if(name!='' && industry!=''){
+               fun(name,industry);
+            }
+            else{
+            empty( );  
+            }
+           
+        }
+        </script>
+        <!--
+           if(name!='' && industry!=''){
+            
+            }
+ we are appling a validation rule here. don't call the method from apex class directly, apply 
+the validation rule. check whether the values are entered or not. only after the values 
+ are entered then call fun(  )
+
+
+-->
+    <apex:actionFunction name="fun" action="{!callMe}" reRender="pb">
+        <apex:param name="name" assignTo="{!name}" value=""/>
+        <apex:param name="industry" assignTo="{!industry}" value=""/>
+        </apex:actionFunction>
+        <apex:actionFunction name="empty" action="{!emptyMsg}" reRender="pb"/>
+    <apex:pageBlock title="Example" id="pb"> 
+        Name:<apex:inputText id="name" onchange="show()"/> <br/><br/>
+        Industry:<apex:inputText id="industry" onchange="show()"/> <br/><br/>
+        <apex:outputLabel value="{!result}"/>  <br/><br/>
+        <!--we are not assigning the value to a variable-->
+        
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
+
+<!--
+where it can be used: enter user name and password after entering both only go to the server
+and check whether they are valied or not. if not entered through the error before only
+
+-->

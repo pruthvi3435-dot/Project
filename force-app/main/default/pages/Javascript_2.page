@@ -1,0 +1,17 @@
+<apex:page controller="Example">
+    <script>
+    function show(){
+     console.log('I am show without parameters');    
+    }
+    function callMe(name){
+        console.log('callMe with name:'+name);
+    }     
+    </script>
+    
+    <apex:form >
+    <apex:commandButton value="Submit" oncomplete="show()"/> 
+        <apex:commandButton value="Static" oncomplete="callMe('Satish')"/>
+        <apex:commandButton value="Global" oncomplete="callMe('{!$User.FirstName}')"/> 
+        <apex:commandButton value="ApexClass" oncomplete="callMe('{!name}')"/>
+    </apex:form>
+</apex:page>

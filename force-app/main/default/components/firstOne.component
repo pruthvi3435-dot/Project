@@ -1,0 +1,8 @@
+<apex:component >
+    <apex:attribute name="empName" type="String" description="Employee Name"/>
+    <apex:attribute name="color" type="String" description="Color"/>
+    <apex:pageBlock title="{!empName}">
+        Your Name: <apex:outputLabel value="{!empName}" style="color:{!color}" />
+    </apex:pageBlock>
+</apex:component>
+<!--attributes are like a door for passing valus into your component-->

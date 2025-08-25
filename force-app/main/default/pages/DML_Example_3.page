@@ -1,0 +1,33 @@
+<apex:page controller="DML_Example_3">
+    <apex:form >
+    <apex:pageBlock title="Account-Contact" >
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="Save" action="{!create}"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockSection title="Account" collapsible="false">
+            <apex:inputText value="{!acc.Name}"/>
+            <apex:inputText value="{!acc.Phone}"/>
+            <apex:inputText value="{!acc.Industry}"/>
+            <apex:inputText value="{!acc.Rating}"/>
+        </apex:pageBlockSection> 
+        <br/><br/>
+        <apex:pageBlockTable value="{!contacts}" var="a" id="one">
+            <apex:column headerValue="Last Name">
+                <apex:inputText value="{!a.LastName}"/>
+            </apex:column>
+            <apex:column headerValue="First Name">
+                <apex:inputText value="{!a.FirstName}"/>
+            </apex:column>
+            <apex:column headerValue="Phone">
+                <apex:inputText value="{!a.Phone}"/>
+            </apex:column>
+            <apex:column headerValue="Email">
+                <apex:inputText value="{!a.Email}"/>
+            </apex:column>
+            <apex:column headerValue="Action">
+                <apex:commandButton value="Add" action="{!add}" reRender="one"/>
+            </apex:column>
+        </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

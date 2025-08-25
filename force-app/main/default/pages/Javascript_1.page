@@ -1,0 +1,7 @@
+<apex:page >
+    <script>
+    console.log('Testing');
+    console.log('Testing');
+    </script>
+    
+</apex:page>

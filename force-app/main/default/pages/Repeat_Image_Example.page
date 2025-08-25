@@ -1,0 +1,32 @@
+<apex:page controller="Repeat_Image_Example">
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .gallery-item {
+            width: 150px;
+            text-align: center;
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+    </style>
+
+    <h2>Product Image Gallery</h2>
+    <div class="gallery">
+        <apex:repeat value="{!products}" var="p">
+            <div class="gallery-item">
+                <img src="{!p.Image_URL__c}" alt="{!p.Name}" />
+                <p>{!p.Name}</p>
+            </div>
+        </apex:repeat>
+    </div>
+</apex:page>

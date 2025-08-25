@@ -1,0 +1,43 @@
+<apex:page id="page">
+    <apex:form id="fm">
+    <apex:pageBlock title="Example" id="pb">
+        <apex:pageBlockButtons location="top">
+        <apex:commandButton value="Submit" oncomplete="show()"/>
+        </apex:pageBlockButtons>
+        <script>
+        function show(){
+        var name=document.getElementById('{!$Component.pbs.pbsi1.name}').value;
+            if(name==''){
+                document.getElementById('{!$Component.pbs.err1}').innerHTML='<font style="color:red">Enter Name</font>';
+            }else{
+            document.getElementById('{!$Component.pbs.err1}').innerHTML='';
+            }
+        var city=document.getElementById('{!$Component.pbs.pbsi2.city}').value;
+            if(city==''){
+                document.getElementById('{!$Component.pbs.err2}').innerHTML='<font style="color:red">Enter City Name</font>';
+            }else{
+            document.getElementById('{!$Component.pbs.err2}').innerHTML='';
+            }
+        }
+        </script>
+        <!--function show(){
+        var name=document.getElementById('{!$Component.pbs.pbsi1.name}').value;
+            alert(name);
+        } this gives when we click submit name is shown on the top-->
+        <apex:pageBlockSection id="pbs">
+        <apex:pageBlockSectionItem id="pbsi1">
+            <apex:outputLabel value="Enter Name"/>
+            <apex:inputText id="name"/>
+            </apex:pageBlockSectionItem>
+            <apex:outputLabel id="err1"/>
+            <apex:pageBlockSectionItem id="pbsi2">
+                <apex:outputLabel value="Enter City"/>
+                <apex:inputText id="city"/>
+            </apex:pageBlockSectionItem>
+            <apex:outputLabel id="err2"/>
+        </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
+
+<!-- when we click on submit if one of the field is not entered it should show message asking to enter-->

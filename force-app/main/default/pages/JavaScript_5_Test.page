@@ -1,0 +1,41 @@
+<apex:page controller="Product_Lines_Test" id="page">
+    <script>
+    function show(myId){
+        var rowId=myId.split(':');
+        var amount=document.getElementById('page:fm:pb:pbt:'+rowId[4]+':price').value;
+        var quant=document.getElementById('page:fm:pb:pbt:'+rowId[4]+':quant').value;
+        var total=parseFloat(amount||0)*parseFloat(quant||0); // ||0 prevents NaN if a field is empty
+  //var total=parseFloat(amount||0)*parseInt(quant||0); parseInt=integer,parseFloat=decimal
+        total=total.toFixed(2);//round to 2 decimal places
+        document.getElementById('page:fm:pb:pbt:'+rowId[4]+':total').value=total;
+    }
+    </script>
+
+    <apex:form id="fm">
+        <apex:pageBlock title="Products" id="pb">
+            <apex:pageBlockTable value="{!products}" var="a" id="pbt">
+                <apex:column headerValue="Product Name">
+                    <apex:inputText value="{!a.name}" id="name"/>
+                </apex:column>
+                <apex:column headerValue="Quantity">
+                    <apex:inputText value="{!a.quantity}" id="quant" onchange="show(this.id)"/>
+                </apex:column>
+                <apex:column headerValue="Product Price">
+                    <apex:inputText value="{!a.amount}" id="price" onchange="show(this.id)"/>
+                </apex:column>
+                <apex:column headerValue="Total">
+                    <apex:inputText value="{!a.total}" id="total"/>
+                </apex:column>
+                <apex:column headerValue="Action">
+                    <apex:commandLink value="Add" action="{!add}" reRender="pbt">
+                        <apex:param name="index" assignTo="{!rowNo}" value="{!a.rowIndex}"/>
+                    </apex:commandLink>
+                    &nbsp; &nbsp;
+                    <apex:commandLink value="Del" action="{!delRow}" reRender="pbt">
+                        <apex:param name="index" assignTo="{!rowNo}" value="{!a.rowIndex}"/>
+                    </apex:commandLink>
+                </apex:column>
+            </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

@@ -1,0 +1,22 @@
+<apex:page controller="Action_Region_Example">
+    <apex:form >
+    <apex:pageBlock id="pb">
+        Name:<apex:inputText value="{!name}"/>
+        <br/><br/>
+        <apex:actionRegion >
+        Phone:<apex:inputText value="{!phone}">
+        <apex:actionSupport event="onchange" action="{!callMe}" reRender="pb"/>
+        </apex:inputText>
+        </apex:actionRegion>
+        <br/><br/>
+        <apex:outputLabel value="{!result}" />
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
+<!--in between action region- whenever any event occurs on this region only data in that region 
+will go to apex class not entire page
+use: whenever we are calling a method from apex class entire data in the form will be submitted
+, but it is not necessary to submit entire data.
+why are you reloading entire page?
+So if we need to go to a field dependency, the best choise is action region
+-->

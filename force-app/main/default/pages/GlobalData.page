@@ -1,0 +1,4 @@
+<apex:page >
+    {!$User.LastName}
+    {!$Organization.Name}
+</apex:page>

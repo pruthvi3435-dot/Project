@@ -1,0 +1,7 @@
+<apex:page controller="Sobject_Example_01">
+    <apex:pageBlock title="Account">
+        <apex:pageBlockSection columns="1">
+        <apex:outputField value="{!acc.Name}"/>
+        </apex:pageBlockSection>
+    </apex:pageBlock>
+</apex:page>

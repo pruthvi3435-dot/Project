@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MyRules</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND( $Setup.TestData__c.Active__c,ISBLANK(Phone))</errorConditionFormula>
+    <errorMessage>Phone number cannot be blank</errorMessage>
+</ValidationRule>

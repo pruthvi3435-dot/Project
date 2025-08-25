@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IMAGE__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE( Applied_Amount__c , 
+10,  IMAGE(&apos;/image/samples/color_red.gif&apos;,&apos;red&apos;,30,30) , 
+20,IMAGE(&apos;/image/samples/color_yellow.gif&apos;,&apos;yellow&apos;,30,30),
+30,IMAGE(&apos;/image/samples/color_green.gif&apos;,&apos;green&apos;,30,30),
+&apos;null&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>IMAGE</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

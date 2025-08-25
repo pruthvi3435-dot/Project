@@ -1,0 +1,8 @@
+<apex:page controller="RepeatExample1">
+   <apex:repeat value="{!accList}" var="acc">
+    <div style="color:{!IF(acc.Industry='Banking','red','black')}">
+        {!acc.Name} - {!acc.Industry}
+    </div>
+</apex:repeat>
+
+</apex:page>

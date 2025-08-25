@@ -1,0 +1,19 @@
+<apex:page controller="SOQL_Example_2">
+    <apex:form >
+    <apex:pageBlock title="SOQL_Example" id="pb">
+        <apex:pageBlockButtons location="top">
+            <apex:commandButton value="NameASC" action="{!sortName}" reRender="pb"/>
+            <apex:commandButton value="NameDESC" action="{!sortDESCName}" reRender="pb"/>   
+            <apex:commandButton value="sortNamePhone" action="{!sortNamePhone}" reRender="pb"/>
+        </apex:pageBlockButtons>
+        <apex:pageBlockTable value="{!accounts}" var="a">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.Phone}"/>
+            <apex:column value="{!a.Industry}"/>
+            <apex:column value="{!a.createdDate}"/>
+            <apex:column value="{!a.lastModifiedDate}"/>
+            <apex:column value="{!a.LastViewedDate}"/>
+        </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
